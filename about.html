@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>من نحن | ليزر طيبة للتجميل</title>
+  <meta name="description" content="تعرفي على مركز ليزر طيبة للتجميل ورسالتنا وخدماتنا.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" width="44" height="44" alt="شعار مركز ليزر طيبة للتجميل">
+      <span>ليزر طيبة للتجميل</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">القائمة</button>
+    <nav id="mainNav" class="main-nav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html" aria-current="page">من نحن</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-title">
+      <h1>من نحن</h1>
+    </section>
+
+    <section class="about-block">
+      <img src="images/about.svg" width="800" height="500" alt="رسم يمثل ملف عميلة وبطاقة معلومات في مركز تجميل">
+      <div>
+        <h2>مركزنا</h2>
+        <p>ليزر طيبة للتجميل مركز في شارع الأربعين متخصص بجلسات الليزر والعناية بالبشرة.</p>
+        <h2>رسالتنا</h2>
+        <p>أن تحصلي على نتيجة آمنة وواضحة، مع شرح كل خطوة قبل الجلسة وبعدها.</p>
+      </div>
+    </section>
+
+    <section class="table-block" aria-labelledby="table-title">
+      <h2 id="table-title">الخدمات المقدمة</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>قائمة الخدمات وطريقة الحجز</caption>
+          <thead>
+            <tr><th scope="col">الخدمة</th><th scope="col">الوصف</th><th scope="col">الحجز</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">إزالة الشعر بالليزر</th><td>جلسات حسب المنطقة المطلوبة</td><td>اتصلي بنا</td></tr>
+            <tr><th scope="row">نضارة البشرة</th><td>تفتيح وتنظيف عميق</td><td>اتصلي بنا</td></tr>
+            <tr><th scope="row">علاج الندبات</th><td>تخفيف آثار حب الشباب</td><td>اتصلي بنا</td></tr>
+            <tr><th scope="row">العناية بالبشرة</th><td>ترطيب وتنظيف حسب نوع البشرة</td><td>اتصلي بنا</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="compare-block" aria-labelledby="compare-title">
+      <h2 id="compare-title">قبل وبعد</h2>
+      <p>حركي المؤشر لمقارنة الصورتين.</p>
+      <div class="compare" id="compare">
+        <img class="compare-after" src="images/after.svg" width="600" height="400" alt="بشرة نظيفة وموحدة اللون بعد الجلسات">
+        <img class="compare-before" src="images/before.svg" width="600" height="400" alt="بشرة فيها بقع داكنة قبل الجلسات">
+        <span class="compare-line" aria-hidden="true"></span>
+      </div>
+      <label class="compare-label" for="compareRange">مؤشر المقارنة</label>
+      <input type="range" id="compareRange" min="0" max="100" value="50">
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>ليزر طيبة للتجميل — شارع الأربعين</p>
+    <p><a href="tel:07812345678">07812345678</a></p>
+    <p>جميع الحقوق محفوظة © 2026</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* ===== المتغيرات: الألوان والخطوط (تتغير من مكان واحد) ===== */
+:root {
+  --pearl: #FBF9F8;   /* خلفية الصفحة */
+  --ink: #0E3B43;     /* اللون الأساسي الغامق */
+  --blush: #F3D9D6;   /* لون وردي فاتح */
+  --brass: #8A5E34;   /* لون نحاسي للتفاصيل */
+  --slate: #3F4F53;   /* لون النص الثانوي */
+  --font-head: "Reem Kufi", "Segoe UI", Tahoma, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ===== إعدادات عامة ===== */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font-body); background: var(--pearl); color: var(--ink); line-height: 1.8; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--ink); }
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.3; margin: 0 0 .5em; }
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.2rem; }
+main > section { padding: 2.5rem 1.25rem; max-width: 72rem; margin-inline: auto; }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+
+/* رابط تخطي المحتوى (لإمكانية الوصول) */
+.skip-link { position: absolute; top: -4rem; right: 1rem; background: var(--ink); color: var(--pearl); padding: .5rem 1rem; z-index: 10; }
+.skip-link:focus { top: 0; }
+
+/* ===== الهيدر والقائمة ===== */
+.site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; padding: .75rem 1.25rem; background: var(--pearl); border-bottom: 1px solid var(--blush); }
+.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; }
+.menu-toggle { font: inherit; background: var(--ink); color: var(--pearl); border: 0; border-radius: .5rem; padding: .5rem 1rem; cursor: pointer; }
+.main-nav { width: 100%; display: none; }
+.main-nav.open { display: block; }
+.main-nav ul { list-style: none; margin: 0; padding: 0; }
+.main-nav a { display: block; padding: .6rem 0; text-decoration: none; font-weight: 600; border-bottom: 2px solid transparent; }
+.main-nav a:hover, .main-nav a[aria-current="page"] { border-bottom-color: var(--brass); }
+
+/* ===== قسم Hero ===== */
+.hero { display: grid; gap: 1.5rem; background: var(--ink); color: var(--pearl); max-width: none; padding: 3rem 1.25rem; align-items: center; }
+main > section.hero { max-width: none; }
+.hero-text p { font-size: 1.1rem; max-width: 34rem; }
+.hero-img { width: 60%; margin-inline: auto; }
+.btn { display: inline-block; font: inherit; font-weight: 600; background: var(--blush); color: var(--ink); border: 0; border-radius: 2rem; padding: .7rem 1.6rem; text-decoration: none; cursor: pointer; }
+.btn:hover { background: #fff; }
+.contact-form .btn { background: var(--ink); color: var(--pearl); }
+.contact-form .btn:hover { background: var(--brass); }
+
+/* ===== الخدمات ===== */
+.service-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
+.service-list li { border-inline-start: 4px solid var(--brass); padding-inline-start: 1rem; }
+.service-list p { margin: 0; color: var(--slate); }
+
+/* ===== شريط الاستشارة ===== */
+.callout { background: var(--blush); max-width: none; text-align: center; }
+main > section.callout { max-width: none; }
+
+/* ===== عنوان الصفحة ===== */
+.page-title { background: var(--blush); max-width: none; padding-block: 2rem; }
+main > section.page-title { max-width: none; }
+
+/* ===== صفحة من نحن ===== */
+.about-block { display: grid; gap: 1.5rem; align-items: center; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 22rem; }
+caption { text-align: start; color: var(--slate); padding-bottom: .5rem; }
+th, td { text-align: start; padding: .7rem; border-bottom: 1px solid var(--blush); }
+thead th { background: var(--ink); color: var(--pearl); }
+
+/* مقارنة قبل وبعد */
+.compare { position: relative; direction: ltr; overflow: hidden; border-radius: .75rem; --pos: 50%; }
+.compare img { width: 100%; }
+.compare-before { position: absolute; inset: 0; height: 100%; object-fit: cover; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.compare-line { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 3px; background: var(--pearl); }
+.compare-label { display: block; margin-top: .75rem; font-weight: 600; }
+#compareRange { width: 100%; accent-color: var(--ink); }
+
+/* ===== صفحة التواصل ===== */
+.contact-grid { display: grid; gap: 2rem; }
+.contact-info ul { list-style: none; padding: 0; margin: 0; }
+.contact-info li { padding: .4rem 0; }
+.contact-form label { display: block; font-weight: 600; margin-top: 1rem; }
+.contact-form input, .contact-form textarea { width: 100%; font: inherit; padding: .65rem; border: 2px solid var(--slate); border-radius: .5rem; background: #fff; color: var(--ink); }
+.contact-form .btn { margin-top: 1.25rem; }
+.error { color: #9B1C1C; margin: .25rem 0 0; min-height: 1.2em; font-size: .95rem; }
+.success { color: #14532D; font-weight: 600; }
+
+/* ===== الفوتر ===== */
+.site-footer { background: var(--ink); color: var(--pearl); text-align: center; padding: 1.5rem 1.25rem; }
+.site-footer p { margin: .2rem 0; }
+.site-footer a { color: var(--blush); }
+
+/* ===== تصميم متجاوب ===== */
+
+/* جوال صغير (360px وأقل) */
+@media (max-width: 360px) {
+  h1 { font-size: 1.8rem; }
+  .brand { font-size: 1rem; }
+  .brand img { width: 36px; height: 36px; }
+}
+
+/* تابلت وما فوق */
+@media (min-width: 768px) {
+  .menu-toggle { display: none; }
+  .main-nav { display: block; width: auto; }
+  .main-nav ul { display: flex; gap: 1.5rem; }
+  .hero { grid-template-columns: 1.3fr 1fr; }
+  .hero-img { width: 100%; }
+  .service-list { grid-template-columns: repeat(2, 1fr); }
+  .about-block { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr 1.5fr; }
+}
+
+/* سطح المكتب (1200px وأكثر) */
+@media (min-width: 1200px) {
+  h1 { font-size: 3rem; }
+  .site-header { padding-inline: 4rem; }
+  .hero { padding-inline: 4rem; }
+  .service-list { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* احترام من يفضل تقليل الحركة */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
